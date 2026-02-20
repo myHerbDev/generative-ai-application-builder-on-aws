@@ -31,6 +31,6 @@
     "@aws-lambda-powertools/tracer": "^2.7.0",
     "@middy/core": "^4.7.0",
     "@types/lodash": "^4.17.7",
-    "lodash": "^4.17.21"
+    "lodash": "^4.17.23"
   }
 }
