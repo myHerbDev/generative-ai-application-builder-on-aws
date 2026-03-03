@@ -17,7 +17,7 @@ aws-lambda-powertools = "2.38.1"
 aws-xray-sdk = "2.13.1"
 python = "^3.11"
 pyjwt = "^2.8.0"
-cryptography = { version = "^43.0.1", markers = "sys_platform == 'linux' and platform_machine == 'x86_64'" }
+cryptography = { version = "^46.0.5", markers = "sys_platform == 'linux' and platform_machine == 'x86_64'" }
 
 [tool.poetry.group.test.dependencies]
 coverage = "7.6.4"
